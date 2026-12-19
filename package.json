@@ -1,0 +1,46 @@
+{
+  "name": "system-analysis-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js toolkit for information-system analysis and design documentation.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./store": "./src/store.js",
+    "./requirements": "./src/requirements.js",
+    "./usecases": "./src/usecases.js",
+    "./erd": "./src/erd.js",
+    "./export": "./src/export.js",
+    "./checklist": "./src/checklist.js"
+  },
+  "bin": {
+    "system-analysis-toolkit": "./bin/cli.js",
+    "sat": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "demo": "node bin/cli.js --help"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "system-analysis",
+    "requirements",
+    "use-case",
+    "erd",
+    "documentation",
+    "cli",
+    "zero-dependencies"
+  ],
+  "author": "EruZerion",
+  "license": "MIT"
+}
