@@ -4,6 +4,12 @@ A zero-dependency Node.js toolkit for information-system analysis and design. It
 
 Built for students and engineers who want a lightweight, offline, scriptable companion for system analysis coursework or early project discovery.
 
+## 📸 Preview
+
+![Preview](./docs/preview-system-analysis-toolkit.png)
+
+*Keluaran nyata dari `node bin/cli.js add-req … check` (CLI `sat`).*
+
 ## Features
 
 - **Requirements management** - CRUD for functional and non-functional requirements with MoSCoW priority, lifecycle status and an owning actor.
